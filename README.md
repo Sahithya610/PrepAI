@@ -5,7 +5,7 @@
 
 ## 🌐 Live Demo
 
-- **[Open PrepAI](https://prepai-frontend-fbtc.onrender.com)**
+- **Frontend: [Open PrepAI](https://prepai-frontend-fbtc.onrender.com)**
 - **API Base URL**: https://prepai-api-aobf.onrender.com
 - **Interactive Docs**: https://prepai-api-aobf.onrender.com/docs
 
